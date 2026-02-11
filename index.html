@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>都道府県シルエットクイズ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <h1>都道府県シルエットクイズ</h1>
+    <p>シルエットを見て都道府県名を入力しよう</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 id="qTitle">Q1. この都道府県は？</h2>
+
+      <div id="imageBox" class="image-box" aria-label="シルエット画像">
+        <!-- JSがここに<img>を差し込む -->
+      </div>
+
+      <label class="label" for="answer">回答</label>
+      <input id="answer" class="input" type="text" placeholder="例：東京都（県なしでもOK）" />
+
+     <div class="buttons">
+  <button id="checkBtn" class="btn primary">判定</button>
+  <button id="prevBtn" class="btn">戻る</button>
+  <button id="nextBtn" class="btn">次へ</button>
+  <button id="resetBtn" class="btn">リセット</button>
+</div>
+
+
+      <div id="msg" class="msg"></div>
+
+      <hr class="sep" />
+
+      <div class="status">
+        <div>スコア：<span id="score">0</span> / <span id="total">3</span></div>
+        <div>ログ：</div>
+      </div>
+
+      <ul id="log" class="log"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
